@@ -1,6 +1,7 @@
 # The Product Photo Prompt Formula
 
 ![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-orange)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/Frrostless/makefun-productphoto-1214/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
 ![Python](https://img.shields.io/badge/Python-3-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
