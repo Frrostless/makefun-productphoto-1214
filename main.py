@@ -1,22 +1,21 @@
 #!/usr/bin/env python3
-"""Product photo prompt formula, version 1 (catalogue-lock cluster).
+"""Product photo prompt formula, version 2 (lifestyle window-light cluster).
 
-A fill-in template with every photographic decision locked as a slot
-(lighting, background, angle, lens, style) plus one filled example.
-Under 120 words and the 780-character gate.
+Same locked slots as v1 but a warm lifestyle scene: window light,
+one prop, shallow depth of field. Under 120 words / 780 characters.
 """
 
 import os
 
 TEXT = (
-    "FORMULA: '[PRODUCT] on [SURFACE], [BACKGROUND], lit by [KEY LIGHT] at 45 degrees "
-    "left + [FILL], shot [ANGLE] with [LENS] at f/[APERTURE], [STYLE], sharp label, "
-    "soft shadow, no hands/text/props.' Fill only the brackets. "
-    "EXAMPLE: 'Matte black earbud case on wet slate, seamless charcoal backdrop, lit by "
-    "a softbox at 45 degrees left + white bounce card right, shot at 30 degrees above "
-    "with 85mm lens at f/8, premium e-commerce style, sharp logo, soft shadow, no "
-    "hands, text or props.' Swap product + surface for any small item; keep the light, "
-    "angle and lens fixed so the whole catalogue matches."
+    "FORMULA: '[PRODUCT] on [SURFACE] beside [ONE PROP], [BACKGROUND], lit by "
+    "[WINDOW LIGHT] from the left, shot [ANGLE] with [LENS] at f/[APERTURE], "
+    "[STYLE], true colours, no hands/text/clutter.' "
+    "EXAMPLE: 'Amber candle jar on oak beside dried eucalyptus, cream plaster wall, "
+    "lit by soft morning window light from the left, shot at 45 degrees with 50mm "
+    "lens at f/2.8, warm lifestyle style, true colours, no hands, text or clutter.' "
+    "Change only product, surface and prop; window, angle and lens stay fixed so "
+    "every listing feels like one shop."
 )
 
 
