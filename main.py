@@ -1,21 +1,21 @@
 #!/usr/bin/env python3
-"""Product photo prompt formula, version 3 (top-down flat-lay cluster).
+"""Product photo prompt formula, version 4 (macro detail cluster).
 
-Overhead layout grid with copy space for listing text. Under 120
+Rim-lit extreme close-up for texture and mechanism shots. Under 120
 words / 780 characters.
 """
 
 import os
 
 TEXT = (
-    "FORMULA: 'Top-down flat lay of [PRODUCT] on [BACKGROUND], [ARRANGEMENT], lit by "
-    "[DIFFUSED LIGHT] overhead, shot 90 degrees overhead with [LENS] at f/[APERTURE], "
-    "[STYLE], even edges, copy space top-left, no hands/text/shadows.' "
-    "EXAMPLE: 'Top-down flat lay of wireless earbuds on sage linen, arranged diagonally "
-    "with the case open, lit by diffused daylight overhead, shot 90 degrees overhead "
-    "with 35mm lens at f/8, clean minimal style, even edges, copy space top-left, no "
-    "hands, text or shadows.' Swap the product and background colour; keep the "
-    "overhead light and layout grid unchanged."
+    "FORMULA: 'Extreme close-up of [PRODUCT DETAIL], [BACKGROUND], lit by [RIM LIGHT] "
+    "from behind-right plus [FILL], shot [ANGLE] with [MACRO LENS] at f/[APERTURE], "
+    "[STYLE], texture razor-sharp, label readable, no hands/text/reflections.' "
+    "EXAMPLE: 'Extreme close-up of a steel watch crown and brushed case, dark gradient "
+    "background, lit by a strip light from behind-right plus soft front fill, shot at "
+    "20 degrees with 100mm macro lens at f/11, premium detail style, texture "
+    "razor-sharp, logo readable, no hands, text or reflections.' Point it at any "
+    "texture or mechanism; the rim light never moves."
 )
 
 
